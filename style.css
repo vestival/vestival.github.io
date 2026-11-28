@@ -1036,3 +1036,30 @@ h1, h2, h3 { text-wrap: balance; }
 [id] { scroll-margin-top: 76px; }
 .skip-link { position: absolute; left: 12px; top: -48px; z-index: 200; padding: 8px 14px; background: var(--accent); color: #fff; border-radius: 8px; font-weight: 600; }
 .skip-link:focus { top: 10px; }
+
+/* ── Motion: press, lift, arrow (Emil Kowalski design-eng rules) ─ */
+:root { --ease-out: cubic-bezier(0.23, 1, 0.32, 1); }
+.btn-primary, .btn-outline, .lang-switch { display: inline-flex; align-items: center; justify-content: center; }
+.btn-primary, .btn-outline, .lang-switch, .theme-toggle, .font-toggle {
+  transition-property: opacity, border-color, color, transform;
+  transition-duration: 0.25s, 0.25s, 0.25s, 160ms;
+  transition-timing-function: ease, ease, ease, var(--ease-out);
+}
+.btn-primary:active, .btn-outline:active, .lang-switch:active,
+.theme-toggle:active, .font-toggle:not(:disabled):active { transform: scale(0.97); }
+
+.other-card, .contact-card, .conf-card-link, .article-item a {
+  transition: border-color var(--transition), color var(--transition), transform 200ms var(--ease-out);
+}
+.article-arrow { transition: transform 200ms var(--ease-out), opacity 200ms ease; }
+
+@media (hover: hover) and (pointer: fine) {
+  .other-card:hover, .contact-card:hover, .conf-card-link:hover { transform: translateY(-2px); }
+  .other-card:hover .article-arrow, .article-item a:hover .article-arrow { transform: translate(2px, -2px); opacity: 0.9; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-primary:active, .btn-outline:active, .lang-switch:active, .theme-toggle:active, .font-toggle:active,
+  .other-card:hover, .contact-card:hover, .conf-card-link:hover,
+  .other-card:hover .article-arrow, .article-item a:hover .article-arrow { transform: none; }
+}

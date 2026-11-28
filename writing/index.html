@@ -3,6 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#eef3f8" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0a121c" media="(prefers-color-scheme: dark)" />
   <title>Writing - Victor Estival</title>
   <meta name="description" content="Long-form writing by Victor Estival on Kubernetes fleets and AI agents on real work. Originals here, copies on dev.to and DZone." />
   <link rel="canonical" href="https://vestival.es/writing/" />
@@ -27,12 +29,14 @@
   <script defer src="https://umami.vestival.es/script.js" data-website-id="8cd49a4f-4316-427f-9799-4610c2093880"></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- NAV -->
   <header>
     <nav class="container">
       <a href="/" class="nav-logo">ve</a>
       <ul>
+        <li><a href="/#ai-teams">AI for teams</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#experience">Experience</a></li>
         <li><a href="/#skills">Skills</a></li>
@@ -40,6 +44,7 @@
         <li><a href="/portfolio.html">Portfolio</a></li>
         <li><a href="/writing/" aria-current="page">Writing</a></li>
       </ul>
+      <a class="lang-switch" href="/es/" hreflang="es" lang="es">ES</a>
       <button class="font-toggle" id="fontDown" aria-label="Decrease font size">A−</button>
       <button class="font-toggle" id="fontUp" aria-label="Increase font size">A+</button>
       <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
@@ -52,6 +57,7 @@
       </button>
     </nav>
   </header>
+  <div id="main" tabindex="-1"></div>
 
   <!-- PAGE INTRO -->
   <div class="page-intro">

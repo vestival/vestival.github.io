@@ -964,7 +964,7 @@ em, i { font-style: normal; font-weight: 700; }
 .hx-title {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: clamp(44px, 6.4vw, 92px);
+  font-size: clamp(34px, 4.8vw, 64px);
   line-height: 0.98;
   letter-spacing: -0.035em;
   text-wrap: balance;
@@ -1013,6 +1013,7 @@ em, i { font-style: normal; font-weight: 700; }
 @media (prefers-reduced-motion: reduce) { .hx-mark::after, .hx-circle path { animation: none; stroke-dashoffset: 0; } }
 @media (max-width: 860px) {
   #hero { padding: 40px 0 40px; }
+  .hx-mark { white-space: normal; }
   .hx-grid { grid-template-columns: 1fr; gap: 36px; }
   .hx-layers { grid-template-columns: 1fr; gap: 20px; }
   .hx-byline { margin-top: 40px; }

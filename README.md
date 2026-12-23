@@ -6,6 +6,7 @@ Source for https://vestival.es. Hand-written static HTML and one stylesheet. No 
 
 - `index.html`: home (hero, about with the Now line, latest writing and projects, experience, skills, contact)
 - `portfolio.html`: everything else, grouped by topic, served at `/portfolio`
+- `media-kit.html`: media kit for brands, served at `/media-kit`, prints to one A4 page
 - `writing/index.html`: the writing index, served at `/writing/`
 - `writing/_template.html`: the template for a post hosted on this site
 - `feed.xml`: RSS feed for posts hosted on this site

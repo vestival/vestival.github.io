@@ -34,7 +34,7 @@ Copy an existing card in the right section of `portfolio.html` and reuse the com
 
 ## Decisions
 
-- Typography: Sora for headings, Inter for body text. Intentional, kept from the earlier version of the site. Do not swap it.
+- Typography: Bricolage Grotesque for headings, Gabarito for body text, JetBrains Mono for labels. Chosen on 25 Nov 2026, replacing Sora and Inter. Do not swap it.
 - Design: the original layout, components and stylesheet are kept as they were. New content reuses existing components. The only CSS added is the rule for the collapsed Earlier work section.
 - Assets: `logos/` and `victor.png` stay in place because the design uses them. `_archive/` is for assets that fall out of use, so they are kept rather than deleted.
 - Analytics: Umami at umami.vestival.es, with its own site ID for the apex domain. The script tag is in the `<head>` of every page, including the post template.

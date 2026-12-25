@@ -37,7 +37,7 @@ The first slot is reserved for the Orca article planned for 7 Dec 2026.
 
 ## How to add a portfolio item
 
-Copy an existing card in the right section of `portfolio.html` and reuse the components already there: `project-card` for main items (title, date and outlet, one line, pill, links), `other-card` for compact lists, `conf-card` for talks, `writing-group` with `article-list` for series. Copies of a piece go in as extra `project-link` "Also on" links. Only add items with a public URL.
+Copy an existing card in the right section of `portfolio.html` and reuse the components already there: `project-card` for main items (title, date, one line, links). The first link covers the whole card and names the outlet, so do not repeat it next to the date. Add a pill only when cards in the same section differ, as in Projects. Join with commas, not "·", `other-card` for compact lists, `conf-card` for talks, `writing-group` with `article-list` for series. Copies of a piece go in as extra `project-link` "Also on" links. Only add items with a public URL.
 
 ## Decisions
 

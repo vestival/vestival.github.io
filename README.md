@@ -6,9 +6,8 @@ Source for https://vestival.es. Hand-written static HTML and one stylesheet. No 
 
 - `index.html`: home (hero, about with the Now line, latest writing and projects, experience, skills, contact)
 - `portfolio.html`: everything else, grouped by topic, served at `/portfolio`
-- `writing/index.html`: the writing index, served at `/writing/`
-- `writing/_template.html`: the template for a post hosted on this site
-- `feed.xml`: RSS feed for posts hosted on this site
+- `writing/index.html`: links to the pieces published elsewhere, served at `/writing/`
+- `writing/_template.html`, `feed.xml`: not in use, left from when posts were going to be hosted here
 - `sitemap.xml`, `robots.txt`
 - `style.css`, `favicon.svg`, `victor.png` (hero portrait), `logos/` (experience and writing logos), `og.jpg` (social preview image)
 - Each page carries the same header, nav, footer and inline script (theme toggle and font size). Copy them from an existing page.
@@ -21,19 +20,13 @@ npx serve .
 
 Then open http://localhost:3000. `serve` maps `/portfolio` to `portfolio.html` the way Netlify does. `python3 -m http.server` works too, but then open `/portfolio.html` by hand.
 
-## How to add a post
+## How to add an article
 
-Posts live at `/writing/<slug>/`. Pick a short slug, for example `orca-two-weeks`.
+Articles are not hosted here. They live on dev.to, DZone, devm.io or suse.com, and the canonical URL points to the place where the piece was first published.
 
-1. Copy the template: `mkdir writing/<slug>` and `cp writing/_template.html writing/<slug>/index.html`.
-2. In the copy, replace every placeholder: `SLUG`, `POST TITLE`, `ONE-SENTENCE SUMMARY`, the ISO date (`2026-12-07`) and the display date (`7 Dec 2026`). Write the body in plain HTML. Delete the `<meta name="robots" content="noindex" />` line and the comment at the top.
-3. Add it to the index: in `writing/index.html`, uncomment the "On this site" section the first time, then add one `other-card` per post, newest first.
-4. Add it to the feed: in `feed.xml`, copy the commented `<item>`, fill it in, uncomment it, and update `lastBuildDate`.
-5. Add it to the sitemap: in `sitemap.xml`, copy the commented `<url>`, fill it in and uncomment it.
-6. Optional: add it to "Latest writing and projects" on `index.html` and drop the oldest entry there.
-7. Publish here first. Syndicate to dev.to or DZone a few days later, with the canonical URL set to `https://vestival.es/writing/<slug>/`. When the copies are live, add them as "Also on" links in the post and in the index.
-
-The first slot is reserved for the Orca article planned for 7 Dec 2026.
+1. In `writing/index.html`, add one `other-card` to "Published elsewhere", newest first: title, date and outlet, link.
+2. Optional: add it to "Latest writing and projects" on `index.html`, drop the oldest entry there and run `python3 i18n/build_es.py`.
+3. Optional: add it to the right section of `portfolio.html` (see below).
 
 ## How to add a portfolio item
 

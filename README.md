@@ -4,13 +4,15 @@ Source for https://vestival.es. Hand-written static HTML and one stylesheet. No 
 
 ## Files
 
-- `index.html`: home (hero, about with the Now line, latest writing and projects, experience, skills, contact)
-- `portfolio.html`: everything else, grouped by topic, served at `/portfolio`
-- `writing/index.html`: links to the pieces published elsewhere, served at `/writing/`
-- `writing/_template.html`, `feed.xml`: not in use, left from when posts were going to be hosted here
+- `index.html`: home. Who I am, one before and after sentence, four pieces, career, contact
+- `writing/index.html`: every article, grouped by topic, newest first, served at `/writing/`. Older ones sit in a closed `<details>`
+- `portfolio.html`: projects and talks, served at `/portfolio`. Earlier work in a closed `<details>`
+- `ai-for-teams.html`: the offer for small teams, served at `/ai-for-teams`
+- `es/`: Spanish home and AI page. Generated, never edited by hand: change the English page, add the new strings to `i18n/es.json`, run `python3 i18n/build_es.py`
+- `style.css`, `favicon.svg`, `victor.jpg` (portrait), `victor.png` (portrait master), `og.jpg` (social preview image)
 - `sitemap.xml`, `robots.txt`
-- `style.css`, `favicon.svg`, `victor.png` (hero portrait), `logos/` (experience and writing logos), `og.jpg` (social preview image)
-- Each page carries the same header, nav, footer and inline script (theme toggle and font size). Copy them from an existing page.
+- `_archive/`: assets that fell out of use
+- Every page carries the same header, contact panel, footer and theme script. Change one, change them all. Bump `?v=` on `style.css` in every page when the CSS changes.
 
 ## Preview locally
 
@@ -24,20 +26,19 @@ Then open http://localhost:3000. `serve` maps `/portfolio` to `portfolio.html` t
 
 Articles are not hosted here. They live on dev.to, DZone, devm.io or suse.com, and the canonical URL points to the place where the piece was first published.
 
-1. In `writing/index.html`, add one `other-card` to "Published elsewhere", newest first: title, date and outlet, link.
-2. Optional: add it to "Latest writing and projects" on `index.html`, drop the oldest entry there and run `python3 i18n/build_es.py`.
-3. Optional: add it to the right section of `portfolio.html` (see below).
+1. In `writing/index.html`, copy an `<article>` to the top of the right group: linked title, `meta` line with date and outlet, one sentence. Copies on other sites go in a `links` line as "Also on".
+2. Optional: swap it for one of the four pieces on `index.html`, then rebuild the Spanish pages.
 
-## How to add a portfolio item
+## How to add a project or talk
 
-Copy an existing card in the right section of `portfolio.html` and reuse the components already there: `project-card` for main items (title, date, one line, links). The first link covers the whole card and names the outlet, so do not repeat it next to the date. Add a pill only when cards in the same section differ, as in Projects. Join with commas, not "·", `other-card` for compact lists, `conf-card` for talks, `writing-group` with `article-list` for series. Copies of a piece go in as extra `project-link` "Also on" links. Only add items with a public URL.
+Copy an `<article>` in `portfolio.html`, newest first: linked title, `meta` line with place or date, one sentence. Only add items with a public URL.
 
 ## Decisions
 
-- Typography: Bricolage Grotesque for headings, Gabarito for body text, JetBrains Mono for labels. Chosen on 25 Nov 2026, replacing Sora and Inter. Do not swap it.
-- Design: the original layout, components and stylesheet are kept as they were. New content reuses existing components. The only CSS added is the rule for the collapsed Earlier work section.
-- Assets: `logos/` and `victor.png` stay in place because the design uses them. `_archive/` is for assets that fall out of use, so they are kept rather than deleted.
-- Analytics: Umami at umami.vestival.es, with its own site ID for the apex domain. The script tag is in the `<head>` of every page, including the post template.
+- Typography: Bricolage Grotesque for headings, Gabarito for body text. Chosen on 25 Nov 2026, replacing Sora and Inter. Do not swap it.
+- Design: redesigned on 25 Dec 2026. Lists are text on the page, without boxes, logos or pills. The only panels are the before and after sentence, the AI case and the contact block.
+- Assets: `_archive/` keeps what falls out of use, so nothing is deleted.
+- Analytics: Umami at umami.vestival.es, with its own site ID for the apex domain. The script tag is in the `<head>` of every page.
 
 ## Rules for copy on this site
 

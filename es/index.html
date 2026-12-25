@@ -3,615 +3,146 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#eef3f8" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#0a121c" media="(prefers-color-scheme: dark)" />
-  <title>Victor Estival: product marketer de infraestructura e IA</title>
-  <meta name="description" content="Technical product marketer en Madrid. Veinte años en infraestructura, once en marketing técnico. Pruebo la infraestructura y la IA de las que escribo." />
+  <meta name="theme-color" content="#eef3f8" />
+  <title>Victor Estival, marketing de producto técnico</title>
+  <meta name="description" content="Marketing de producto que un ingeniero lee sin torcer el gesto. Kubernetes, Rancher y agentes de IA, probados en mi laboratorio antes de escribir sobre ellos." />
   <link rel="canonical" href="https://vestival.es/es/" />
-  <link rel="alternate" hreflang="en" href="https://vestival.es/es/" />
+  <link rel="alternate" hreflang="en" href="https://vestival.es/" />
   <link rel="alternate" hreflang="es" href="https://vestival.es/es/" />
-  <link rel="alternate" hreflang="x-default" href="https://vestival.es/es/" />
+  <link rel="alternate" hreflang="x-default" href="https://vestival.es/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Victor Estival" />
   <meta property="og:url" content="https://vestival.es/es/" />
-  <meta property="og:title" content="Victor Estival: product marketer de infraestructura e IA" />
-  <meta property="og:description" content="Technical product marketer en Madrid. Veinte años en infraestructura, once en marketing técnico. Pruebo la infraestructura y la IA de las que escribo." />
+  <meta property="og:title" content="Victor Estival, marketing de producto técnico" />
+  <meta property="og:description" content="Marketing de producto que un ingeniero lee sin torcer el gesto. Kubernetes, Rancher y agentes de IA, probados en mi laboratorio antes de escribir sobre ellos." />
   <meta property="og:image" content="https://vestival.es/og.jpg" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:site" content="@victorestival" />
   <meta name="twitter:creator" content="@victorestival" />
-  <meta name="twitter:title" content="Victor Estival: product marketer de infraestructura e IA" />
-  <meta name="twitter:description" content="Technical product marketer en Madrid. Veinte años en infraestructura, once en marketing técnico. Pruebo la infraestructura y la IA de las que escribo." />
-  <meta name="twitter:image" content="https://vestival.es/og.jpg" />
-  <link rel="alternate" type="application/rss+xml" title="Victor Estival, writing" href="https://vestival.es/feed.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Gabarito:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-  <link rel="stylesheet" href="../style.css?v=20261225" />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Gabarito:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="stylesheet" href="/style.css?v=20261226" />
+  <script>try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'light'; } catch {}</script>
   <script defer src="https://umami.vestival.es/script.js" data-website-id="8cd49a4f-4316-427f-9799-4610c2093880"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Saltar al contenido</a>
-
-  <!-- NAV -->
-  <header>
-    <nav class="container">
-      <a href="/es/" class="nav-logo">ve</a>
-      <ul>
-        <li><a href="#about">Sobre mí</a></li>
-        <li><a href="#experience">Experiencia</a></li>
-        <li><a href="#ai-teams">IA para equipos</a></li>
-        <li><a href="#skills">Habilidades</a></li>
-        <li><a href="#contact">Contacto</a></li>
-        <li><a href="../portfolio.html">Portfolio</a></li>
-        <li><a href="/writing/">Artículos</a></li>
-      </ul>
-      <a class="lang-switch" href="/" hreflang="en" lang="en">EN</a>
-      <button class="font-toggle" id="fontDown" aria-label="Reducir tamaño de letra">A−</button>
-      <button class="font-toggle" id="fontUp" aria-label="Aumentar tamaño de letra">A+</button>
-      <button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
-        <span class="icon-sun">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        </span>
-        <span class="icon-moon">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-        </span>
-      </button>
-    </nav>
-  </header>
-  <div id="main" tabindex="-1"></div>
-
-  <!-- HERO -->
-  <section id="hero">
-    <div class="container">
-      <div class="hx-grid">
-        <div class="hx-main">
-          <h1 class="hx-title">Soy Victor. Un product marketer que monta y prueba la <span class="hx-mark">infraestructura y la IA</span> de las que escribe.</h1>
-          <p class="hx-sub">Product marketing técnico de Rancher y Kubernetes en SUSE. Pruebo en mi propio laboratorio lo que cuento, y uso agentes de IA en mi propio trabajo y cuento qué aguanta, con números.</p>
-          <div class="hx-cta">
-            <a href="../portfolio.html" class="btn-primary">Mira mi trabajo</a>
-            <a href="#contact" class="btn-outline">Hablemos</a>
+  <div class="wrap">
+    <header class="top">
+      <a class="name" href="/es/">Victor Estival</a>
+      <nav aria-label="Principal">
+        <a href="/writing/">Artículos</a>
+        <a href="/portfolio.html">Proyectos y charlas</a>
+        <a href="/es/ai-for-teams.html">IA para equipos</a>
+        <a href="#contact">Contacto</a>
+        <a class="lang" href="/" hreflang="en" lang="en">English</a>
+        <button class="theme" type="button" aria-label="Cambiar entre claro y oscuro">
+          <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+          <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="hero">
+        <div>
+          <h1>Marketing de producto que un ingeniero lee sin torcer el gesto.</h1>
+          <p class="lead">Soy Victor. Me encargo del posicionamiento, los lanzamientos y el contenido técnico de productos de infraestructura, y antes los pruebo en mi laboratorio. Ahora mismo, Rancher y Kubernetes en SUSE.</p>
+          <div class="actions">
+            <a class="button" href="/writing/">Ver mi trabajo</a>
+            <a href="#contact">Hablemos</a>
           </div>
         </div>
-        <aside class="hx-measure" aria-label="En cifras">
-          <div class="hx-stat">
-            <div class="hx-number-wrap"><span class="hx-number">20+</span><svg class="hx-circle" viewBox="0 0 300 140" preserveAspectRatio="none" aria-hidden="true"><path d="M150 8 C 240 6, 296 34, 292 72 C 288 114, 220 134, 140 132 C 60 130, 6 108, 8 70 C 10 34, 70 10, 168 14" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg></div>
-            <p class="hx-unit">Años en infraestructura empresarial</p>
-          </div>
-          <div class="hx-ruler" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="hx-stat-row">
-            <div class="hx-stat"><span class="hx-number hx-number-sm">11</span><p class="hx-unit">Años en marketing técnico</p></div>
-            <div class="hx-stat"><span class="hx-number hx-number-sm">6.300+</span><p class="hx-unit">Seguidores en LinkedIn</p></div>
-          </div>
-        </aside>
+        <img src="/victor.jpg" alt="Caricatura de Victor Estival, sonriendo, con sudadera negra" width="640" height="800" />
       </div>
-      <div class="hx-byline">
-        <img src="../victor.png" alt="Victor Estival" class="hx-avatar" width="64" height="64" />
-        <p><strong>Victor Estival</strong>, Madrid. De los centros de datos a Kubernetes, y de montar infraestructura a explicarla.</p>
-        <div class="hero-social">
-          <a href="https://www.linkedin.com/in/vestival" target="_blank" rel="noopener" aria-label="LinkedIn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-          <a href="https://github.com/vestival" target="_blank" rel="noopener" aria-label="GitHub">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          </a>
-          <a href="https://x.com/victorestival" target="_blank" rel="noopener" aria-label="Twitter/X">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          </a>
-        </div>
-      </div>
-      <ol class="hx-layers">
-        <li><span class="hx-layer-k">Product marketing</span><p>Rancher y Kubernetes en SUSE. Donde se ejecuta la IA.</p></li>
-        <li><span class="hx-layer-k">Go-to-market</span><p>Una startup de IA que construye un agente de análisis de datos.</p></li>
-        <li><span class="hx-layer-k">Manos a la obra</span><p>Sesiones semanales montando IA para una empresa de nueve personas en Madrid.</p></li>
-      </ol>
-    </div>
-  </section>
 
-  <!-- AI FOR TEAMS -->
-
-  <!-- ABOUT -->
-  <section id="about">
-    <div class="container">
-      <p class="section-label" aria-hidden="true"></p>
-      <div class="about-grid">
-        <div class="about-main">
-          <h2>Lo pruebo en mi laboratorio<br>antes de escribir sobre ello.</h2>
-          <p>
-            Soy technical product marketing manager en <strong>SUSE</strong>, donde trabajo en
-            <strong>Rancher</strong> y Kubernetes, con equipos de plataforma que gestionan flotas de Kubernetes.
-          </p>
-          <p>
-            También uso agentes de IA en mi propio backlog y cuento lo que falla, con números. Ahora mismo, con <strong>Orca</strong>, con agentes en paralelo resolviendo el backlog de mi app de finanzas personales, cada uno en su propio git worktree.
-          </p>
-          <p>
-            Antes del marketing fui arquitecto de soluciones en <strong>Logicalis</strong> y arquitecto cloud de OpenStack en <strong>Canonical</strong>. Pasé al marketing técnico en <strong>Red Hat</strong>,
-            <strong>Microsoft</strong> y <strong>SUSE</strong>, y de 2022 a principios de 2026 dirigí el marketing de producto en <strong>Chainlink</strong>, <strong>Polkadot</strong>, <strong>Polygon</strong> y
-            <strong>Algorand Foundation</strong>.
-          </p>
-          <p>
-            <strong>Ahora:</strong> Flotas de Kubernetes con Rancher y Fleet en Amazon EKS. Agentes en trabajo real, con Orca como banco de pruebas. Las opiniones de esta web son mías.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- LATEST WORK -->
-  <section id="latest" style="border-bottom: 1px solid var(--border);">
-    <div class="container">
-      <p class="section-label" aria-hidden="true"></p>
-      <h2 class="section-heading">Últimos artículos y proyectos</h2>
-      <ul class="article-list">
-        <li class="article-item">
-          <a href="https://dev.to/vestival/importing-an-eks-cluster-you-already-run-what-changes-and-what-stays-5g09" target="_blank" rel="noopener">
-            Importing an EKS cluster you already run: what changes and what stays
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://dev.to/vestival/four-agents-four-issues-five-minutes-three-of-them-stopped-and-asked-me-for-data-45oe" target="_blank" rel="noopener">
-            Four agents, four issues, five minutes. Three of them stopped and asked me for data
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://dev.to/vestival/after-15-years-of-vs-code-i-gave-my-backlog-to-parallel-agents-in-orca-2e45" target="_blank" rel="noopener">
-            After 15 years of VS Code, I gave my backlog to parallel agents in Orca
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://dev.to/vestival/disabling-a-user-in-rancher-leaves-every-binding-in-place-remove-the-membership-if-you-mean-12c4" target="_blank" rel="noopener">
-            Disabling a user in Rancher leaves every binding in place
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://dev.to/vestival/i-ran-two-skill-scanners-on-my-own-agent-skills-one-said-do-not-install-59hk" target="_blank" rel="noopener">
-            I ran two skill scanners on my own agent skills. One said do not install.
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://devm.io/devops/gitops-scale-kubernetes" target="_blank" rel="noopener">
-            GitOps at Scale: patterns that survive 50 clusters (devm.io)
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://stellar-split-site.vercel.app" target="_blank" rel="noopener">
-            Stellar Split, built in two days at HackMeridian Lisbon
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-        <li class="article-item">
-          <a href="https://github.com/vestival/stellar-workshop-spain" target="_blank" rel="noopener">
-            Deploy on Stellar workshops, Barcelona and Madrid
-            <span class="article-arrow">↗</span>
-          </a>
-        </li>
-      </ul>
-      <div class="hero-cta" style="margin: 32px 0 0;">
-        <a href="../portfolio.html" class="btn-primary">Todo mi trabajo</a>
-        <a href="/writing/" class="btn-outline">Artículos</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience">
-    <div class="container">
-      <p class="section-label" aria-hidden="true"></p>
-      <h2 class="section-heading">Experiencia</h2>
-
-      <div class="exp-grid">
-
-        <!-- Current role -->
-        <div class="exp-card exp-card--fractional">
-          <div class="exp-logo">
-            <img src="../logos/suse.png" alt="SUSE"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">SU</div>
+      <section class="edit">
+        <h2>Un ejemplo</h2>
+        <div class="edit-pair">
+          <div>
+            <p class="label">La versión de siempre</p>
+            <p><del>Esta versión incorpora potentes capacidades de GPU que agilizan los flujos de trabajo.</del></p>
           </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Technical Product Marketing Manager</h3>
-                <span class="exp-company">SUSE</span>
-              </div>
-              <span class="exp-date">2026 - Actualidad</span>
-            </div>
-            <p>Marketing de producto para Rancher y Kubernetes, incluido SUSE Rancher for AWS. Escribo notas de campo desde mi laboratorio en EKS y trabajo con equipos de plataforma que gestionan flotas de Kubernetes.</p>
-            <div class="pill-row">
-              <span class="pill web2">Kubernetes</span>
-              <span class="pill web2">Infraestructura</span>
-            </div>
+          <div>
+            <p class="label">La mía</p>
+            <p><strong>Kubernetes v1.37 trae una función de GPU que vale justo por esto: no tienes que cambiar nada en las specs de tus pods.</strong></p>
           </div>
         </div>
+      </section>
 
-        <!-- Web3 row 1 -->
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/algorand.png" alt="Algorand Foundation"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">AF</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Head of Product Marketing</h3>
-                <span class="exp-company">Algorand Foundation</span>
-              </div>
-              <span class="exp-date">abr 2025 - mar 2026</span>
-            </div>
-            <p>Monté el área de marketing de producto desde cero. Pasamos de 186 a 440 desarrolladores activos al mes y organicé un programa de hackathons con más de 800 asistentes y más de 205 proyectos.</p>
-            <span class="pill web3">Web3</span>
-          </div>
+      <section id="work">
+        <h2>Empieza por aquí</h2>
+        <div class="list">
+          <article>
+            <h3><a href="https://dev.to/vestival/back-up-rancher-before-you-upgrade-three-ways-the-backup-step-failed-in-my-2152-lab-5hih">Haz una copia de Rancher antes de actualizar</a></h3>
+            <p>Todas las guías empiezan con "primero, haz una copia". La hice. Solo ese paso falló de tres maneras distintas.</p>
+          </article>
+          <article>
+            <h3><a href="https://dzone.com/articles/measured-outcomes-manually-scaling-fleet-prod">Escalar producción a mano cuando la gestiona Fleet</a></h3>
+            <p>Puede acabar de tres maneras. Probé las tres y medí cada una.</p>
+          </article>
+          <article>
+            <h3><a href="https://dev.to/vestival/four-agents-four-issues-five-minutes-three-of-them-stopped-and-asked-me-for-data-45oe">Cuatro agentes, cuatro tareas, cinco minutos</a></h3>
+            <p>Les di mis tareas pendientes a unos agentes de IA. Tres de los cuatro pararon a pedirme datos. Con el tiempo y el coste de cada uno.</p>
+          </article>
+          <article>
+            <h3><a href="https://devm.io/devops/gitops-scale-kubernetes">Patrones de GitOps que aguantan 50 clústeres</a></h3>
+            <p>Cuatro decisiones que salen más baratas cuando todavía tienes dos.</p>
+          </article>
         </div>
+        <p class="after"><a href="/writing/">Todos los artículos, en inglés</a></p>
+      </section>
 
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/polygon.png" alt="Polygon Labs"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">PL</div>
+      <section id="career">
+        <h2>Fui arquitecto antes que marketer</h2>
+        <p class="intro">Diseñé nubes OpenStack en Canonical y llevé el centro de demos de Logicalis. Después he pasado once años explicando ese tipo de productos a quienes tienen que usarlos.</p>
+        <div class="list three">
+          <div>
+            <h3>SUSE</h3>
+            <p>Marketing de producto técnico para Rancher. Es mi segunda vez aquí: en 2021 monté el equipo de marketing técnico.</p>
           </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Head of Product Marketing</h3>
-                <span class="exp-company">Polygon Labs</span>
-              </div>
-              <span class="exp-date">ene 2024 - mar 2025</span>
-            </div>
-            <p>Dirigí el marketing de producto de zkEVM y CDK. Trabajé codo con codo con DevRel para que los desarrolladores tuvieran todo lo necesario para construir en Polygon y quisieran hacerlo.</p>
-            <span class="pill web3">Web3</span>
+          <div>
+            <h3>Algorand y Polygon</h3>
+            <p>Dirigí el marketing de producto en las dos. En Algorand, los desarrolladores activos al mes pasaron de 186 a 440.</p>
+          </div>
+          <div>
+            <h3>Chainlink y Polkadot</h3>
+            <p>Marketing de producto para desarrolladores, desde oráculos hasta una plataforma blockchain entera.</p>
+          </div>
+          <div>
+            <h3>Microsoft</h3>
+            <p>Responsable de la audiencia de desarrolladores. Coordiné a diez personas de developer relations.</p>
+          </div>
+          <div>
+            <h3>Red Hat</h3>
+            <p>Cuatro años de marketing técnico para Ansible, CloudForms y Satellite.</p>
           </div>
         </div>
+      </section>
 
-        <!-- Web3 row 2 -->
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/polkadot.png" alt="Parity Labs"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">PK</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Developer Product Marketing Manager</h3>
-                <span class="exp-company">Parity Labs (Polkadot)</span>
-              </div>
-              <span class="exp-date">abr 2023 - ene 2024</span>
-            </div>
-            <p>Ayudé a Polkadot a contar una historia más clara a los desarrolladores. Llevé programas y hackathons para hacer crecer la comunidad y que los desarrolladores quisieran formar parte de la plataforma.</p>
-            <span class="pill web3">Web3</span>
-          </div>
+      <section id="contact" class="contact">
+        <h2>¿Tienes un producto que los ingenieros todavía no se creen?</h2>
+        <p class="intro">Escríbeme por LinkedIn. También doy charlas, escribo artículos y <a href="/es/ai-for-teams.html">ayudo a equipos pequeños a trabajar con IA</a>. En español o en inglés.</p>
+        <div class="actions">
+          <a class="button" href="https://www.linkedin.com/in/vestival">Escríbeme por LinkedIn</a>
+          <a href="https://github.com/vestival">GitHub</a>
+          <a href="https://dev.to/vestival">dev.to</a>
+          <a href="https://dzone.com/users/3052024/vestival.html">DZone</a>
+          <a href="https://x.com/victorestival">X</a>
         </div>
-
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/chainlink.png" alt="Chainlink Labs"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">CL</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Product Marketing Lead</h3>
-                <span class="exp-company">Chainlink Labs</span>
-              </div>
-              <span class="exp-date">mar 2022 - dic 2022</span>
-            </div>
-            <p>Me hice cargo de todo el portfolio de producto e hice que el mercado entendiera cada producto, entre ellos Proof of Reserve y Data Feeds. Mi trabajo era que se entendiera por qué Chainlink era infraestructura esencial.</p>
-            <span class="pill web3">Web3</span>
-          </div>
-        </div>
-
-        <!-- Web2 row 1 -->
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/suse.png" alt="SUSE"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">SU</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Head of Technical Marketing</h3>
-                <span class="exp-company">SUSE</span>
-              </div>
-              <span class="exp-date">abr 2021 - mar 2022</span>
-            </div>
-            <p>Monté un equipo de marketing técnico de cuatro personas para Rancher, NeuVector y SUSE Linux Enterprise, y convertí material muy técnico en contenido que los equipos de ventas podían usar.</p>
-            <span class="pill web2">Infraestructura</span>
-          </div>
-        </div>
-
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/microsoft.png" alt="Microsoft"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">MS</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Developer Audience Lead</h3>
-                <span class="exp-company">Microsoft</span>
-              </div>
-              <span class="exp-date">feb 2020 - mar 2021</span>
-            </div>
-            <p>Centrado por completo en la comunidad de desarrolladores, a la escala de Microsoft. Coordiné a diez profesionales de developer relations y creé programas, contenido y eventos para acercar a los desarrolladores a la nube de Microsoft.</p>
-            <span class="pill web2">Marketing para desarrolladores</span>
-          </div>
-        </div>
-
-        <!-- Web2 row 2 -->
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/redhat.png" alt="Red Hat"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">RH</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Principal Technical Marketing Manager</h3>
-                <span class="exp-company">Red Hat</span>
-              </div>
-              <span class="exp-date">nov 2015 - ene 2020</span>
-            </div>
-            <p>Casi cinco años construyendo el marketing técnico de los productos de gestión de Red Hat: CloudForms, Satellite y Ansible. Creé contenido, demos y relatos para que los equipos de TI entendieran por qué el open source era la apuesta correcta para su infraestructura.</p>
-            <span class="pill web2">Infraestructura</span>
-          </div>
-        </div>
-
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/canonical.png" alt="Canonical"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">CA</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Cloud Architect</h3>
-                <span class="exp-company">Canonical Ltd.</span>
-              </div>
-              <span class="exp-date">ago 2014 - dic 2015</span>
-            </div>
-            <p>Acompañé a clientes en los primeros días de OpenStack y la nube privada. Estuve en todo, desde la preventa hasta la implantación, y eso me dio una base técnica en la que sigo apoyándome.</p>
-            <span class="pill web2">Infraestructura</span>
-          </div>
-        </div>
-
-        <!-- Logicalis card -->
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/logicalis.png" alt="Logicalis"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">LG</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Solutions Architect</h3>
-                <span class="exp-company">Logicalis Spain</span>
-              </div>
-              <span class="exp-date">sep 2010 - ago 2014</span>
-            </div>
-            <p>Cuatro años apoyando a equipos de ventas con demos, presentaciones técnicas y propuestas de solución complejas. Llevé el Demo Center y amplié su catálogo de 6 a 28 productos. Aquí aprendí a hacer tangible la tecnología para quien no vive dentro de ella.</p>
-            <span class="pill web2">Infraestructura</span>
-          </div>
-        </div>
-
-        <!-- IBM early career card -->
-        <div class="exp-card">
-          <div class="exp-logo">
-            <img src="../logos/ibm.svg" alt="IBM"
-              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" loading="lazy"/>
-            <div class="logo-fb" style="display:none">IBM</div>
-          </div>
-          <div class="exp-body">
-            <div class="exp-top">
-              <div>
-                <h3>Sistemas e infraestructura</h3>
-                <span class="exp-company">Ecosistema IBM</span>
-              </div>
-              <span class="exp-date">2005 - 2010</span>
-            </div>
-            <p>Donde empezó todo. Di formación y soporte de AIX, WebSphere, Tivoli y Power Systems de IBM, en puestos de soporte, consultoría y formación en distintas empresas. La base técnica sobre la que se construye todo lo demás.</p>
-            <span class="pill web2">Infraestructura</span>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <section id="ai-teams">
-    <div class="container">
-      <p class="section-label" aria-hidden="true"></p>
-      <h2 class="section-heading">Tu equipo ya paga por IA.<br>Yo hago que forme parte del trabajo.</h2>
-      <p class="ai-lead">La mayoría de equipos pequeños compra licencias de IA, y el conocimiento acaba repartido entre chats, carpetas de Drive y la cabeza de una persona. Me siento con tu equipo, monto las herramientas alrededor de cómo ya trabajáis y os dejo un sistema que funciona sin mí.</p>
-      <dl class="ai-list">
-        <div><dt>Memoria compartida</dt><dd>El contexto de tu empresa en ficheros de texto, en un repositorio privado y versionado. Todos los asistentes que usa tu equipo leen el mismo conocimiento, cada cambio queda registrado y puedes cambiar de proveedor sin perderlo.</dd></div>
-        <div><dt>Conexiones una sola vez</dt><dd>Correo, documentos, notas y herramientas de diseño conectados una sola vez, con las cuentas de empresa y las personales separadas y cada una con su alcance.</dd></div>
-        <div><dt>Un asistente que es tuyo</dt><dd>Un asistente de equipo, en tu servidor o en tu nube, con un agente por persona o por cliente y permisos separados. Recordatorios y resúmenes diarios que puedes revisar y llevarte.</dd></div>
-        <div><dt>Costes bajo control</dt><dd>El modelo adecuado para cada tarea, una sesión por tarea y plugins de ahorro de tokens, para que la factura del mes no dé sorpresas.</dd></div>
-        <div><dt>El resto de herramientas</dt><dd>CRM, gestor de contraseñas, dictado y notas de reuniones, elegidos para un equipo de tu tamaño.</dd></div>
-      </dl>
-      <div class="ai-case">
-        <p class="ai-case-label">Trabajo reciente</p>
-        <p>Una consultora de nueve personas en Madrid, tras tres sesiones. Su conocimiento estaba en unidades compartidas, una app de notas, una hoja de control y dos cuentas de IA separadas. Con la fundadora y su mano derecha, semana a semana:</p>
-        <ul class="ai-case-list">
-          <li>Una carpeta de empresa con ficheros de texto (quiénes somos, clientes, decisiones, design systems, conocimiento, proyectos), versionada en un repositorio privado. Las carpetas personales se quedan en cada portátil.</li>
-          <li>Un asistente de IA configurado para cada persona: memoria, búsqueda de chats e instrucciones propias.</li>
-          <li>Un asistente compartido para el equipo, con correo, documentos, notas y herramientas de diseño conectados una sola vez.</li>
-          <li>Dictado y notas de reuniones que el asistente puede buscar.</li>
-          <li>Un gestor de contraseñas con bóvedas compartidas y passkeys, y un CRM antes de cualquier herramienta de enriquecimiento.</li>
-          <li>Plugins de ahorro de tokens y una sesión por tarea, para que la factura sea predecible.</li>
-        </ul>
-      </div>
-      <div class="hero-cta">
-        <a href="https://app.reclaim.ai/m/victore/flexible-quick-meeting" target="_blank" rel="noopener" class="btn-primary">Reserva una llamada</a>
-        <a href="#contact" class="btn-outline">Otras formas de contactar</a>
-      </div>
-      <p class="ai-note">Sesiones en español o en inglés, en remoto o en Madrid.</p>
-    </div>
-  </section>
-
-  <!-- SKILLS -->
-  <section id="skills">
-    <div class="container">
-      <p class="section-label" aria-hidden="true"></p>
-      <h2 class="section-heading">Habilidades</h2>
-      <div class="skills-grid">
-        <div class="skill-block">
-          <h4>IA y agentes</h4>
-          <div class="tags">
-            <span>Claude Code (a diario)</span>
-            <span>Orca (agentes en paralelo)</span>
-            <span>OpenClaw</span>
-            <span>Hermes Agent</span>
-            <span>MCP servers</span>
-            <span>Skills de agentes y escáneres de skills</span>
-            <span>LLM locales (Ollama)</span>
-            <span>Claude, Gemini, OpenAI</span>
-            <span>Codex</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <h4>Kubernetes y cloud</h4>
-          <div class="tags">
-            <span>Kubernetes</span>
-            <span>Rancher</span>
-            <span>Fleet y GitOps</span>
-            <span>Amazon EKS</span>
-            <span>AWS CloudFormation</span>
-            <span>OpenStack</span>
-            <span>Ansible</span>
-            <span>Preventa</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <h4>Marketing de producto</h4>
-          <div class="tags">
-            <span>Posicionamiento y mensajes</span>
-            <span>Estrategia go-to-market</span>
-            <span>Lanzamiento de producto</span>
-            <span>Análisis competitivo</span>
-            <span>Creación de buyer personas</span>
-            <span>Precios de producto</span>
-            <span>Relatos de venta</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <h4>Marketing para desarrolladores</h4>
-          <div class="tags">
-            <span>Developer advocacy</span>
-            <span>Estrategia de hackathons</span>
-            <span>Contenido técnico</span>
-            <span>Colaboración con DevRel</span>
-            <span>Experiencia de desarrollador</span>
-            <span>Documentación</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <h4>Web3</h4>
-          <div class="tags">
-            <span>Protocolos blockchain</span>
-            <span>DeFi</span>
-            <span>dApps</span>
-            <span>Smart Contracts</span>
-            <span>Pagos entre agentes (x402)</span>
-            <span>Web3 GTM</span>
-          </div>
-        </div>
-        <div class="skill-block">
-          <h4>Lenguajes</h4>
-          <div class="tags">
-            <span>Python</span>
-            <span>Ruby</span>
-            <span>TypeScript</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <p class="section-label" aria-hidden="true"></p>
-      <h2 class="section-heading">Hablemos</h2>
-      <p class="contact-sub"><strong>Trabaja conmigo:</strong> Asesoro en product marketing y en IA para equipos pequeños, y doy charlas y escribo sobre Kubernetes y agentes de IA. <a href="https://www.linkedin.com/in/vestival" target="_blank" rel="noopener" style="color: var(--accent);">Escríbeme por LinkedIn</a>.</p>
-      <div class="contact-cards">
-        <a href="https://www.linkedin.com/in/vestival" target="_blank" rel="noopener" class="contact-card">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
-          <span>linkedin.com/in/vestival</span>
-        </a>
-        <a href="https://x.com/victorestival" target="_blank" rel="noopener" class="contact-card">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          <span>@victorestival</span>
-        </a>
-        <a href="https://github.com/vestival" target="_blank" rel="noopener" class="contact-card">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-          <span>github.com/vestival</span>
-        </a>
-        <a href="https://dev.to/vestival" target="_blank" rel="noopener" class="contact-card">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-          <span>dev.to/vestival</span>
-        </a>
-        <a href="https://dzone.com/users/3052024/vestival.html" target="_blank" rel="noopener" class="contact-card">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
-          <span>DZone</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer>
-    <div class="container">
-      <span>&copy; 2026 Victor Estival</span>
-      <a href="https://github.com/vestival" target="_blank" rel="noopener" class="footer-github">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844a9.59 9.59 0 012.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-        github.com/vestival
-      </a>
-    </div>
-  </footer>
+      </section>
+    </main>
+    <footer>© 2026 Victor Estival, Madrid. Las opiniones son mías.</footer>
+  </div>
 
   <script>
-    const html = document.documentElement;
-
-    // Theme
-    const toggle = document.getElementById('themeToggle');
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    html.setAttribute('data-theme', savedTheme);
-    toggle.addEventListener('click', () => {
-      const next = html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      html.setAttribute('data-theme', next);
-      localStorage.setItem('theme', next);
+    if (location.hash === '#ai-teams') location.replace(document.querySelector('.contact .intro a').href); // old links
+    document.querySelector('.theme').addEventListener('click', () => {
+      const root = document.documentElement;
+      root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+      try { localStorage.setItem('theme', root.dataset.theme); } catch {}
     });
-
-    // Font size – 100% to 300% in 25% steps
-    const ZOOM_LEVELS = [1, 1.25, 1.5, 1.75, 2.0, 2.25, 2.5, 2.75, 3.0];
-    let zoomIndex = parseInt(localStorage.getItem('font-level') || '0', 10);
-    const fontDown = document.getElementById('fontDown');
-    const fontUp   = document.getElementById('fontUp');
-    function applyZoom() {
-      document.body.style.zoom = ZOOM_LEVELS[zoomIndex];
-      localStorage.setItem('font-level', zoomIndex);
-      fontDown.disabled = zoomIndex === 0;
-      fontUp.disabled   = zoomIndex === ZOOM_LEVELS.length - 1;
-    }
-    applyZoom();
-    fontDown.addEventListener('click', () => { if (zoomIndex > 0) { zoomIndex--; applyZoom(); } });
-    fontUp.addEventListener('click',   () => { if (zoomIndex < ZOOM_LEVELS.length - 1) { zoomIndex++; applyZoom(); } });
   </script>
-
 </body>
 </html>

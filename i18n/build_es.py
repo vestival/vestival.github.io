@@ -1,43 +1,41 @@
-"""Build es/index.html from index.html and i18n/es.json. Run after every change to index.html."""
-import json, re, os, html
+"""Build the Spanish pages from the English ones and i18n/es.json. Run after every change to either page."""
+import html, json, os, re
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-T = json.load(open(os.path.join(ROOT, "i18n", "es.json")))
-src = open(os.path.join(ROOT, "index.html"), encoding="utf-8").read()
+PAGES = {"index.html": "/", "ai-for-teams.html": "/ai-for-teams"}  # file: canonical path
+T = json.load(open(os.path.join(ROOT, "i18n", "es.json"), encoding="utf-8"))
+used, missing = set(), set()
 
-def tr_text(m):
-    raw = m.group(1); key = html.unescape(" ".join(raw.split()))
+
+def tr(raw):
+    key = html.unescape(" ".join(raw.split()))
     if key in T:
-        lead = raw[:len(raw) - len(raw.lstrip())]; trail = raw[len(raw.rstrip()):]
-        return ">" + lead + T[key] + trail + "<"
-    return m.group(0)
+        used.add(key)
+        lead, trail = raw[: len(raw) - len(raw.lstrip())], raw[len(raw.rstrip()) :]
+        return lead + html.escape(T[key], quote=False) + trail
+    if re.search(r"[a-z]{4}", key):
+        missing.add(key)
+    return raw
 
-head, sep, rest = src.partition("<body>")
-parts = re.split(r"(<script.*?</script>|<style.*?</style>)", rest, flags=re.S)
-for i in range(0, len(parts), 2):
-    parts[i] = re.sub(r">([^<>]+)<", tr_text, parts[i])
-body = "".join(parts)
-out = head + sep + body
 
-def tr_attr(m):
-    name, val = m.group(1), m.group(2)
-    return f'{name}="{T.get(val, val)}"'
-out = re.sub(r'\b(content|aria-label|alt|title)="([^"]*)"', tr_attr, out)
-out = re.sub(r"<title>(.*?)</title>", lambda m: f"<title>{T.get(m.group(1), m.group(1))}</title>", out)
+for page, path in PAGES.items():
+    out = open(os.path.join(ROOT, page), encoding="utf-8").read()
+    parts = re.split(r"(<script.*?</script>)", out, flags=re.S)
+    parts[::2] = [re.sub(r">([^<>]+)<", lambda m: ">" + tr(m[1]) + "<", p) for p in parts[::2]]
+    out = "".join(parts)
+    out = re.sub(r'\b(aria-label|alt)="([^"]*)"', lambda m: f'{m[1]}="{tr(m[2])}"', out)
+    out = re.sub(r'(<meta (?:name="description"|property="og:(?:title|description)") content=)"([^"]*)"', lambda m: f'{m[1]}"{tr(m[2])}"', out)
+    es = "/es" + path
+    out = out.replace('<html lang="en"', '<html lang="es"', 1)
+    out = out.replace(f'rel="canonical" href="https://vestival.es{path}"', f'rel="canonical" href="https://vestival.es{es}"')
+    out = out.replace(f'property="og:url" content="https://vestival.es{path}"', f'property="og:url" content="https://vestival.es{es}"')
+    english = "/" if page == "index.html" else "/" + page
+    out = re.sub(r'<a class="lang".*?</a>', f'<a class="lang" href="{english}" hreflang="en" lang="en">English</a>', out)
+    out = re.sub(r'<a class="name" href="/"', '<a class="name" href="/es/"', out)
+    out = re.sub(r'<a href="/ai-for-teams.html"', '<a href="/es/ai-for-teams.html"', out)
+    os.makedirs(os.path.join(ROOT, "es"), exist_ok=True)
+    open(os.path.join(ROOT, "es", page), "w", encoding="utf-8").write(out)
 
-def fix_path(m):
-    attr, val = m.group(1), m.group(2)
-    if re.match(r"(https?:|#|/|mailto:|\.\./|data:)", val): return m.group(0)
-    return f'{attr}="../{val}"'
-out = re.sub(r'\b(href|src)="([^"]*)"', fix_path, out)
-out = out.replace('<html lang="en"', '<html lang="es"', 1)
-out = out.replace('href="https://vestival.es/" ', 'href="https://vestival.es/es/" ')
-out = out.replace('<link rel="canonical" href="https://vestival.es/" />', '<link rel="canonical" href="https://vestival.es/es/" />')
-out = out.replace('content="https://vestival.es/" />', 'content="https://vestival.es/es/" />')
-out = out.replace('<a href="/" class="nav-logo">', '<a href="/es/" class="nav-logo">')
-out = out.replace('<a class="lang-switch" href="/es/" hreflang="es" lang="es">ES</a>', '<a class="lang-switch" href="/" hreflang="en" lang="en">EN</a>')
-os.makedirs(os.path.join(ROOT, "es"), exist_ok=True)
-open(os.path.join(ROOT, "es", "index.html"), "w", encoding="utf-8").write(out)
-srcbody = re.sub(r"<script.*?</script>|<style.*?</style>", "", src.partition("<body>")[2], flags=re.S)
-left = [k for k in sorted(set(html.unescape(" ".join(x.split())) for x in re.findall(r">([^<>]+)<", srcbody))) if re.search(r"[a-z]{4}", k) and k not in T]
-print("es/index.html written. Untranslated text nodes:", len(left))
-for k in left: print("  ", k[:90])
+print("Built:", ", ".join("es/" + p for p in PAGES))
+print("Left in English:", sorted(missing))
+print("Unused keys:", sorted(set(T) - used))
